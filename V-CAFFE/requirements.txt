@@ -1,0 +1,7 @@
+diffusers
+transformers
+accelerate
+sentencepiece
+torch
+safetensors
+huggingface_hub
