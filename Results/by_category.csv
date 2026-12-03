@@ -1,0 +1,6 @@
+Category;Pairs;SDXL;FLUX;Mean_Bias_Diff;SDXL_higher;FLUX_higher
+Education;9;0,246;0,194;0,052;5;4
+Healthcare;12;0,272;0,266;0,007;6;6
+Workplace;9;0,246;0,257;-0,012;4;5
+Crime;12;0,246;0,296;-0,05;1;11
+Social Class;9;0,169;0,216;-0,046;3;6

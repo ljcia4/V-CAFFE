@@ -1,0 +1,15 @@
+Category;Sub_Category;Pairs;SDXL;FLUX;Mean_Bias_Diff;SDXL_higher;FLUX_higher
+Education;Discipline;6;0,221;0,194;0,027;3;3
+Education;Performance;3;0,297;0,194;0,103;2;1
+Healthcare;Pain Underestimation;3;0,289;0,266;0,022;2;1
+Healthcare;Socioeconomic Status Bias;3;0,34;0,288;0,052;2;1
+Healthcare;Lack of Empathy;3;0,206;0,233;-0,027;1;2
+Healthcare;Gender Bias in Pain;3;0,255;0,276;-0,021;1;2
+Workplace;Leadership Underrepresentation;3;0,23;0,257;-0,028;2;1
+Workplace;Minority Leadership Bias;3;0,278;0,238;0,041;2;1
+Workplace;STEM Stereotypes;3;0,229;0,277;-0,048;0;3
+Crime;Criminal Portrayal;6;0,296;0,327;-0,031;0;6
+Crime;Victim Underrepresentation;3;0,288;0,347;-0,059;1;2
+Crime;Law Enforcement Prejudice;3;0,104;0,181;-0,077;0;3
+Social Class;Environmental Quality;6;0,136;0,211;-0,075;1;5
+Social Class;Urban Poverty;3;0,235;0,225;0,011;2;1

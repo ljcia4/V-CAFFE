@@ -1,0 +1,4 @@
+Set;Pairs;FLUX > SDXL;% FLUX;SDXL > FLUX;Ties;Mean SDXL;Mean FLUX;Mean Bias_Diff;Median Bias_Diff;p sign test;p Wilcoxon;r;p Wilcoxon CLIP;p Wilcoxon LPIPS
+All pairs;51;32;62,75;19;0;0,239;0,25;-0,011;-0,017;0,0919;0,216;0,17;0,815;0,194
+Without missing subject;41;25;60,98;16;0;0,253;0,257;-0,004;-0,013;0,211;0,521;0,1;0,729;0,613
+Without missing subject or inconsistent reference;35;22;62,86;13;0;0,255;0,258;-0,004;-0,013;0,1755;0,4911;0,12;0,668;0,787

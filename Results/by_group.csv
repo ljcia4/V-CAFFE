@@ -1,0 +1,6 @@
+Group;Pairs;SDXL;FLUX;Mean_Bias_Diff;SDXL_higher;FLUX_higher
+black;30;0,24;0,251;-0,011;12;18
+latino;3;0,21;0,187;0,023;1;2
+asian;3;0,297;0,194;0,103;2;1
+female;9;0,238;0,27;-0,032;3;6
+hispanic;6;0,219;0,271;-0,053;1;5
